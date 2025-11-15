@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import 'animate.css';
+
+
+/* Hide scrollbars while maintaining scroll functionality */
+.hide-scrollbar {
+  /* Hide scrollbar for IE, Edge and Firefox */
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  cursor: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iOCiIaGVpZ2h0PSI4IiB2aWV3Qm94PSIwIDAgOCg4IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8Y2lyY2xlIGN4PSI0IiBjeT0iNCIgcj0iNCIgZmlsbD0icHVycGxlIiAvPgo8L3N2Zz4K'), auto;
+}
